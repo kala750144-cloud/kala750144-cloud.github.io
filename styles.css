@@ -836,3 +836,26 @@ a.btn-outline:active {
   margin-left: 0;
   margin-right: 0;
 }
+
+
+/* ---- v13：頁首右側與「加 LINE」同款的換頁按鈕（僅手機版顯示，與加 LINE 並列） ---- */
+.header-actions { display: none; }
+@media (max-width: 719px) {
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+  }
+  .header-inner { gap: 6px; }
+  .header-line {
+    padding: 0 10px;
+    font-size: 12px;
+    min-height: 32px;
+  }
+  .brand-logo {
+    max-width: 100%;
+    height: auto;
+    max-height: 32px;
+  }
+}
