@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>後台示範｜南巷糧舖</title>
+  <meta name="description" content="南巷糧舖示範後台：上下架商品、修改價格和庫存、查看新訂單、更新出貨狀態。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="admin">
+  <a class="skip" href="#main">跳到主要內容</a>
+  <div class="demo-banner">示範作品（非客戶案例）。本站不會收款，資料只存在您的瀏覽器。</div>
+  <header class="shop-header">
+    <div class="wrap shop-bar">
+      <a class="shop-logo" href="index.html">南巷糧舖</a>
+      <nav class="shop-nav" aria-label="賣場">
+        <a href="index.html">商品</a>
+        <a href="cart.html">購物車<span class="cart-badge" data-cart-count></span></a>
+        <a href="admin.html" aria-current="page">後台示範</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="admin-page">
+    <div class="wrap">
+      <h1>後台示範</h1>
+      <p class="admin-lead">中文大字、一眼看懂。資料只存在您的瀏覽器，可隨時還原。</p>
+      <div class="admin-toolbar">
+        <button class="btn btn-ghost" type="button" id="reset-demo">還原示範資料</button>
+        <a class="btn" href="index.html">回到前台</a>
+      </div>
+      <div id="admin-stats" class="stats"></div>
+      <section class="admin-section" aria-labelledby="h-products">
+        <h2 id="h-products">商品管理</h2>
+        <p class="admin-lead">可上架或下架、修改價格和庫存。變更後會立刻儲存。</p>
+        <div id="admin-products"></div>
+      </section>
+      <section class="admin-section" aria-labelledby="h-orders">
+        <h2 id="h-orders">訂單管理</h2>
+        <p class="admin-lead">查看新訂單，並更改出貨狀態：待出貨、已出貨、已完成。</p>
+        <div id="admin-orders"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="shop-footer">
+    <div class="wrap">
+      <p>南巷糧舖｜示範作品（非客戶案例）</p>
+      <p><a href="../works.html">返回作品集</a></p>
+    </div>
+  </footer>
+  <script src="js/shop.js"></script>
+</body>
+</html>

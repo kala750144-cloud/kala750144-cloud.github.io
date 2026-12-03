@@ -698,3 +698,141 @@ a.btn-line:active {
   /* 從選單跳到各區時，標題不被固定頁首遮住 */
   section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 }
+
+
+/* ---- v9：第二頁「網站與創作」與首頁入口按鈕（不改既有元件外觀） ---- */
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 180px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--gold-lt);
+  border: 1px solid var(--gold);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+}
+.btn-outline,
+a.btn-outline:link,
+a.btn-outline:visited {
+  color: var(--gold-lt);
+  -webkit-text-fill-color: var(--gold-lt);
+}
+.btn-outline:hover,
+.btn-outline:focus-visible,
+.btn-outline:active,
+a.btn-outline:hover,
+a.btn-outline:focus-visible,
+a.btn-outline:active {
+  color: var(--cream);
+  -webkit-text-fill-color: var(--cream);
+  background: rgba(201, 162, 74, 0.12);
+}
+.btn-outline:focus-visible {
+  outline: 2px solid var(--gold-lt);
+  outline-offset: 3px;
+}
+.more-works-cta { margin-top: 28px; margin-bottom: 0; }
+
+.site-nav a[aria-current="page"] { color: var(--gold-lt); }
+
+.page-hero {
+  padding: 36px 0 32px;
+}
+.page-hero .rule {
+  display: block;
+  width: 48px;
+  height: 1px;
+  background: var(--gold);
+  margin-bottom: 16px;
+}
+.pill {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  color: var(--gold-lt);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+}
+.pill-making {
+  background: rgba(201, 162, 74, 0.12);
+}
+.pack-title {
+  margin: 0 0 14px;
+  color: var(--gold-lt);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-align: center;
+  font-family: var(--serif);
+}
+.deliver-box { max-width: 40em; margin: 0 auto 8px; }
+.deliver-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.deliver-list li {
+  position: relative;
+  padding: 4px 0 4px 22px;
+  color: var(--cream);
+  font-size: 16px;
+  line-height: 1.7;
+}
+.deliver-list li::before {
+  content: "・";
+  position: absolute;
+  left: 0;
+  color: var(--gold-lt);
+}
+.sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 28px;
+}
+.sticker-item { margin: 0; min-width: 0; }
+.sticker-frame {
+  background: #f3ead6;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+.sticker-frame picture,
+.sticker-frame img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 719px) {
+  .btn-outline { width: 100%; max-width: 360px; }
+  .page-hero { padding: 24px 0 20px; }
+  .sticker-grid { gap: 8px; }
+  .sticker-frame { padding: 4px; }
+}
+
+/* 新增一項選單後，平板寬度避免擠在一起或溢出 */
+@media (min-width: 720px) and (max-width: 959px) {
+  .site-nav { gap: 12px; }
+  .site-nav a { font-size: 13px; }
+}
+@media (min-width: 960px) {
+  .page-hero { padding: 48px 0 40px; }
+}
+
+#shop figure, #stickers figure, #game figure {
+  margin-left: 0;
+  margin-right: 0;
+}

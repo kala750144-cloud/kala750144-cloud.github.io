@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>南巷糧舖｜示範賣場</title>
+  <meta name="description" content="虛構示範商店「南巷糧舖」。可瀏覽商品、加入購物車、送出示範訂單，並在後台練習上下架、改價格庫存與出貨狀態。不會產生真實付款。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">跳到主要內容</a>
+  <div class="demo-banner">示範作品（非客戶案例）。本站不會收款，資料只存在您的瀏覽器。</div>
+  <header class="shop-header">
+    <div class="wrap shop-bar">
+      <a class="shop-logo" href="index.html">南巷糧舖</a>
+      <nav class="shop-nav" aria-label="賣場">
+        <a href="index.html" aria-current="page">商品</a>
+        <a href="cart.html">購物車<span class="cart-badge" data-cart-count></span></a>
+        <a href="admin.html">後台示範</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="hero-banner">
+        <picture>
+          <source type="image/webp" srcset="images/shop-hero.webp">
+          <img src="images/shop-hero.jpg" width="1600" height="900" alt="南巷糧舖：日常所需，細心備齊。示範作品（非客戶案例）">
+        </picture>
+      </div>
+      <p class="intro">南巷糧舖是虛構的示範商店，用來展示獨立賣場網站的前台與後台。您可以瀏覽商品、加入購物車並送出示範訂單，再到「後台示範」查看與更改出貨狀態。</p>
+      <h1 class="section-title">全部商品</h1>
+      <div id="product-grid" class="product-grid"></div>
+    </div>
+  </main>
+  <footer class="shop-footer">
+    <div class="wrap">
+      <p>南巷糧舖｜示範作品（非客戶案例）</p>
+      <p><a href="../works.html">返回作品集</a></p>
+    </div>
+  </footer>
+  <script src="js/shop.js"></script>
+</body>
+</html>

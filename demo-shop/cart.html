@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>購物車｜南巷糧舖</title>
+  <meta name="description" content="南巷糧舖示範購物車。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="cart">
+  <a class="skip" href="#main">跳到主要內容</a>
+  <div class="demo-banner">示範作品（非客戶案例）。本站不會收款，資料只存在您的瀏覽器。</div>
+  <header class="shop-header">
+    <div class="wrap shop-bar">
+      <a class="shop-logo" href="index.html">南巷糧舖</a>
+      <nav class="shop-nav" aria-label="賣場">
+        <a href="index.html">商品</a>
+        <a href="cart.html" aria-current="page">購物車<span class="cart-badge" data-cart-count></span></a>
+        <a href="admin.html">後台示範</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1 class="section-title" style="margin-top:24px">購物車</h1>
+      <div id="cart-list" class="cart-list"></div>
+      <p class="totals" id="cart-totals"></p>
+      <p class="btn-row" id="cart-actions" style="justify-content:flex-end">
+        <a class="btn btn-ghost" href="index.html">繼續逛</a>
+        <a class="btn" id="go-checkout" href="checkout.html">前往結帳</a>
+      </p>
+    </div>
+  </main>
+  <footer class="shop-footer">
+    <div class="wrap">
+      <p>南巷糧舖｜示範作品（非客戶案例）</p>
+      <p><a href="../works.html">返回作品集</a></p>
+    </div>
+  </footer>
+  <script src="js/shop.js"></script>
+</body>
+</html>
