@@ -859,3 +859,29 @@ a.btn-outline:active {
     max-height: 32px;
   }
 }
+
+/* ---- v14：桌機版（720px 以上）選單列的「更多作品」改成與「加 LINE」同款金色按鈕 ---- */
+@media (min-width: 720px) {
+  .site-nav a.nav-more,
+  .site-nav a.nav-more:link,
+  .site-nav a.nav-more:visited,
+  .site-nav a.nav-more:hover,
+  .site-nav a.nav-more:focus-visible,
+  .site-nav a.nav-more:active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid #f0dca0;
+    background: linear-gradient(180deg, #e3c77a 0%, #c9a24a 100%);
+    color: var(--navy);
+    -webkit-text-fill-color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+    opacity: 1;
+    filter: none;
+  }
+  .site-nav a.nav-more:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 2px; }
+}
