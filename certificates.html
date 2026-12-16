@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>專業證照｜簡沛賞｜AI訓練師</title>
+  <meta name="description" content="簡沛賞｜AI訓練師持有的專業證照。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=14">
+  <style>
+    /* 證照頁：卡片沿用網站的海軍藍與金色框線，之後新增證照只要再加一張 .cert-card */
+    .cert-grid {
+      display: grid;
+      gap: 24px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .cert-card {
+      margin: 0;
+      padding: 16px;
+      background: linear-gradient(180deg, var(--navy-3), var(--navy));
+      border: 1px solid var(--gold-line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .cert-card .frame { display: block; background: #fff; }
+    .cert-card figcaption {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-lt);
+      margin-top: 16px;
+      text-align: center;
+      letter-spacing: 0.04em;
+    }
+    .cert-meta {
+      list-style: none;
+      margin: 10px 0 0;
+      padding: 0;
+      text-align: center;
+    }
+    .cert-meta li { color: var(--muted); font-size: 16px; line-height: 1.8; }
+    @media (min-width: 720px) {
+      .cert-card { padding: 24px; }
+      .cert-card figcaption { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="簡沛賞｜AI訓練師">
+        <img class="brand-logo" src="images/logo-full-dark.svg" width="521" height="116" alt="簡沛賞｜AI訓練師">
+      </a>
+      <div class="header-actions">
+        <a class="header-line" href="index.html">回首頁</a>
+        <a class="header-line" href="https://line.me/R/ti/p/@670luclt" target="_blank" rel="noopener noreferrer">加 LINE</a>
+      </div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-button" aria-label="開啟或關閉選單">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="site-nav" aria-label="主要">
+        <a href="index.html#about">關於我</a>
+        <a href="index.html#services">服務項目</a>
+        <a href="index.html#works">作品集</a>
+        <a class="nav-more" href="works.html">更多作品</a>
+        <a href="index.html#process">合作流程</a>
+        <a href="index.html#contact">聯絡</a>
+        <a class="nav-line" href="https://line.me/R/ti/p/@670luclt" target="_blank" rel="noopener noreferrer">加 LINE</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-hero" id="top">
+      <div class="wrap">
+        <span class="rule" aria-hidden="true"></span>
+        <h1>
+          <span class="hero-name">專業證照</span>
+        </h1>
+        <p class="tagline">國家技術士證照</p>
+      </div>
+    </section>
+
+    <section class="band alt" id="certificates">
+      <div class="wrap">
+        <div class="cert-grid">
+          <!-- 一張證照一張 .cert-card；之後考到新證照，在這裡往下複製一張卡片即可 -->
+          <figure class="cert-card">
+            <a class="frame" href="images/cert-computer-software-c.jpg" target="_blank" rel="noopener">
+              <img src="images/cert-computer-software-c.jpg" width="1200" height="880" alt="電腦軟體應用丙級技術士證，身分證統一編號與出生日期已遮蔽">
+            </a>
+            <figcaption>電腦軟體應用 丙級技術士</figcaption>
+            <ul class="cert-meta">
+              <li>勞動部 發</li>
+              <li>生效日期：民國103年06月29日</li>
+            </ul>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band contact" id="cert-contact">
+      <div class="wrap">
+        <p class="center"><a class="btn-outline" href="index.html">返回首頁</a></p>
+        <p class="center"><a class="btn-line" href="https://line.me/R/ti/p/@670luclt" target="_blank" rel="noopener noreferrer">加 LINE 詢問</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>簡沛賞｜AI訓練師</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('nav-toggle');
+      document.querySelectorAll('.site-nav a').forEach(function (link) {
+        link.addEventListener('click', function () { toggle.checked = false; });
+      });
+    })();
+  </script>
+</body>
+</html>
