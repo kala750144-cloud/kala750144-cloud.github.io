@@ -885,3 +885,46 @@ a.btn-outline:active {
   }
   .site-nav a.nav-more:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 2px; }
 }
+
+
+/* ---- v15：頁首新增「證照」按鈕（手機版與「更多作品」同款金色按鈕；桌機／平板版與「更多作品」同款金色按鈕） ---- */
+.site-nav a { white-space: nowrap; }
+@media (min-width: 720px) {
+  .site-nav a.nav-cert,
+  .site-nav a.nav-cert:link,
+  .site-nav a.nav-cert:visited,
+  .site-nav a.nav-cert:hover,
+  .site-nav a.nav-cert:focus-visible,
+  .site-nav a.nav-cert:active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid #f0dca0;
+    background: linear-gradient(180deg, #e3c77a 0%, #c9a24a 100%);
+    color: var(--navy);
+    -webkit-text-fill-color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+    opacity: 1;
+    filter: none;
+  }
+  .site-nav a.nav-cert:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 2px; }
+}
+@media (min-width: 720px) and (max-width: 959px) {
+  .site-nav { gap: 6px; }
+}
+@media (min-width: 720px) and (max-width: 729px) {
+  .site-nav { gap: 5px; }
+}
+@media (max-width: 719px) {
+  .wrap.header-inner { width: calc(100% - 20px); }
+  .header-inner { gap: 4px; }
+  .header-actions { gap: 4px; }
+  .header-line { padding: 0 7px; font-size: 12px; }
+  .nav-button { width: 34px; margin-right: -4px; }
+}
+.footer-links { margin-top: 8px; text-align: center; }
+.footer-links a { color: var(--gold-lt); text-underline-offset: 3px; }
