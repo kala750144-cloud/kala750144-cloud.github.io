@@ -964,7 +964,7 @@ a.btn-outline:active {
 .hero-quick .btn-line,
 .hero-quick .btn-outline { min-width: 0; padding: 0 20px; }
 
-#pricing { scroll-margin-top: calc(var(--header-h) + 14px); }
+#pricing, .price-card[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 .pricing { margin-top: 40px; }
 .price-title { margin-top: 0; }
 .price-intro {
