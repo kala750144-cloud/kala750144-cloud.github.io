@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -32,8 +32,7 @@
       </label>
       <nav class="site-nav" aria-label="主要">
         <a href="#about">關於我</a>
-        <a href="#services">服務項目</a>
-        <a href="#pricing">價目表</a>
+        <a href="#services">服務與價目</a>
         <a href="#reviews">真實評價</a>
         <a href="#works">作品集</a>
         <a class="nav-more nav-cert" href="certificates.html">證照</a>
@@ -56,16 +55,16 @@
           </h1>
           <p class="tagline">官方 LINE、網站、LINE 貼圖、文書排版、Excel、簡報 PPT、社群圖文，我用 AI 幫你做好，再自己逐字、逐頁檢查。</p>
           <ul class="hero-services" aria-label="主力服務">
-            <li><a href="#price-line">官方 LINE 建置與代操</a></li>
-            <li><a href="#price-web">形象／一頁式／購物網站</a></li>
-            <li><a href="#price-social">LINE 貼圖</a></li>
-            <li><a href="#price-doc">文書排版／Excel／簡報 PPT</a></li>
-            <li><a href="#price-social">社群圖文文案</a></li>
+            <li><a href="#srv-line">官方 LINE 建置與代操</a></li>
+            <li><a href="#srv-web">形象／一頁式／購物網站</a></li>
+            <li><a href="#srv-sticker">LINE 貼圖</a></li>
+            <li><a href="#srv-doc">文書排版／Excel／簡報 PPT</a></li>
+            <li><a href="#srv-social">社群圖文文案</a></li>
           </ul>
           <p class="hero-note">先講清楚：我會先給你看預覽，你滿意再付款。全程用官方 LINE 文字溝通，不用打電話，也不用視訊。</p>
           <nav class="hero-quick" aria-label="快速導覽">
             <a class="btn-line" href="https://line.me/R/ti/p/@670luclt" target="_blank" rel="noopener noreferrer">加官方 LINE 詢價</a>
-            <a class="btn-outline" href="#pricing">看價目表</a>
+            <a class="btn-outline" href="#services">看服務與價目</a>
             <a class="btn-outline" href="#reviews">真實評價</a>
             <a class="btn-outline" href="#works">作品示範</a>
           </nav>
@@ -102,106 +101,85 @@
     </section>
 
     <section class="band" id="services">
-      <div class="wrap">
-        <h2>接案服務</h2>
+      <div class="wrap" id="pricing">
+        <h2>接案服務與價目表</h2>
+        <p class="lead">價格直接寫在各項服務裡，手機不用放大看圖。以下皆為起價參考，先確認內容與交期，再報固定價。</p>
         <ul class="service-grid">
-          <li class="service-card">
+          <li class="service-card" id="srv-line">
             <h3>官方 LINE 建置與代操</h3>
-            <p>適合：想讓客人用 LINE 找到菜單、價目、預約或聯絡方式的店家與個人品牌</p>
-            <p>內容：官方 LINE 建置、加購 AI 自動回覆、官方 LINE 代操（每月 4 則圖文訊息）</p>
-            <p>提醒：未認證帳號的「商業簡介」只能在 LINE 裡面看到，沒有可以對外分享的網頁連結。</p>
-          </li>
-          <li class="service-card">
-            <h3>Word 文件排版</h3>
-            <p>適合：公告、簡章、報告、表單、履歷</p>
-            <p>交付：排版好的 Word 檔＋PDF 檔，統一字型、標題層級、頁碼與目錄</p>
-          </li>
-          <li class="service-card">
-            <h3>Excel 資料整理</h3>
-            <p>適合：營收表、庫存表、名單、報價單</p>
-            <p>交付：整理好的 Excel 檔，資料清理、公式加總、篩選排序、表格美化與 A4 列印設定</p>
-          </li>
-          <li class="service-card">
-            <h3>PPT 簡報製作</h3>
-            <p>適合：提案、新品介紹、活動說明、對內報告</p>
-            <p>交付：PPT 檔＋PDF 檔，整理重點、統一版型、圖表與配圖</p>
-          </li>
-          <li class="service-card">
-            <h3>AI 輔助文案及視覺設計</h3>
-            <p>適合：宣傳文案、活動主視覺、IG／FB 貼文圖文、LINE 官方帳號圖文選單與推播圖</p>
-            <p>交付：文案稿與圖檔；社群圖做好後交給店家自行上傳</p>
-          </li>
-          <li class="service-card">
-            <h3>網站製作</h3>
-            <p>適合：網路賣場、品牌形象網站、活動報名頁、一頁式銷售頁</p>
-            <p>交付：一次交付網站與原始檔。後台中文、文字大，可自行上下架、改價格庫存、查訂單與出貨狀態。網域、主機與金流用您自己的帳號開通；交件後如需修改或維護，可另行報價。</p>
-            <p><a href="works.html#shop">看示範賣場</a></p>
-          </li>
-          <li class="service-card">
-            <h3>LINE 貼圖製作</h3>
-            <p>適合：LINE 靜態貼圖、動態貼圖繪製與規格整理</p>
-            <p>交付：以 AI 輔助繪製，依 LINE 規格整理，交付做好的貼圖壓縮檔；上架由您自己操作</p>
-          </li>
-          <li class="service-card">
-            <h3>小說改編與影音腳本</h3>
-            <p>適合：短劇劇本、YouTube 說書腳本、分集大綱、對白與分鏡規劃</p>
-            <p>交付：文字腳本。請提供原著或已取得授權的文本；只做文字，不含影片生成、配音與剪輯</p>
-          </li>
-        </ul>
-        <div class="pricing" id="pricing">
-        <h3 class="center price-title">服務價目表</h3>
-        <p class="price-intro">價格直接寫在這裡，手機不用放大看圖。以下都是起價，實際金額會看內容多寡與難度，先確認內容與交期，再報固定價。</p>
-        <div class="price-grid">
-          <section class="price-card" id="price-line" aria-labelledby="price-line-title">
-            <h4 id="price-line-title">官方 LINE</h4>
-            <dl class="price-list">
+            <dl class="srv-prices">
               <div><dt>官方 LINE 建置</dt><dd>NT$5,500 起</dd></div>
               <div><dt>加購 AI 自動回覆</dt><dd>NT$1,000 起</dd></div>
-              <div><dt>官方 LINE 代操<span class="price-sub">每月 4 則圖文訊息</span></dt><dd>NT$3,000／月</dd></div>
+              <div><dt>官方 LINE 代操（每月 4 則圖文）</dt><dd>NT$3,000／月</dd></div>
             </dl>
-            <p class="price-note">未認證帳號的「商業簡介」僅於 LINE 內顯示，無外部網頁連結。</p>
-          </section>
-          <section class="price-card" id="price-web" aria-labelledby="price-web-title">
-            <h4 id="price-web-title">網站製作</h4>
-            <dl class="price-list">
+            <p>適合：想讓客人用 LINE 找到菜單、價目、預約或聯絡方式的店家與個人品牌。</p>
+            <p class="srv-note">提醒：未認證帳號的「商業簡介」只能在 LINE 內顯示，無外部網頁連結。</p>
+          </li>
+          <li class="service-card" id="srv-web">
+            <h3>網站製作</h3>
+            <dl class="srv-prices">
               <div><dt>形象官網／一頁式網站</dt><dd>NT$8,000 起</dd></div>
               <div><dt>購物官網</dt><dd>NT$25,000 起</dd></div>
             </dl>
-            <p class="price-note">交件後如需修改或維護，可另行報價。<a href="works.html#shop">看示範賣場</a></p>
-          </section>
-          <section class="price-card" id="price-doc" aria-labelledby="price-doc-title">
-            <h4 id="price-doc-title">文書・資料・簡報</h4>
-            <dl class="price-list">
-              <div><dt>Word 排版<span class="price-sub">3 萬～5 萬字</span></dt><dd>NT$3,000 起</dd></div>
-              <div><dt>Excel 資料整理</dt><dd>NT$1,000 起</dd></div>
-              <div><dt>PPT 簡報<span class="price-sub">10 頁</span></dt><dd>NT$2,000 起</dd></div>
+            <p>適合：網路賣場、品牌形象網站、活動報名頁、一頁式銷售頁。</p>
+            <p>交付：一次交付網站與原始檔；中文後台字大好操作，網域、主機與金流用您自己的帳號開通。交件後如需修改或維護，可另行報價。</p>
+            <p><a href="works.html#shop">看示範賣場</a></p>
+          </li>
+          <li class="service-card" id="srv-doc">
+            <h3>Word 文件排版</h3>
+            <dl class="srv-prices">
+              <div><dt>Word 排版（3 萬～5 萬字）</dt><dd>NT$3,000 起</dd></div>
             </dl>
-          </section>
-          <section class="price-card" id="price-social" aria-labelledby="price-social-title">
-            <h4 id="price-social-title">社群・AI 文案與繪圖・貼圖</h4>
-            <dl class="price-list">
-              <div><dt>社群貼文文案＋配圖<span class="price-sub">4 篇</span></dt><dd>NT$2,000 起</dd></div>
+            <p>適合：手冊、公告、簡章、報告、表單、履歷。</p>
+            <p>交付：排版好的 Word 檔＋PDF 檔，統一字型、標題層級、頁碼與目錄。</p>
+          </li>
+          <li class="service-card" id="srv-excel">
+            <h3>Excel 資料整理</h3>
+            <dl class="srv-prices">
+              <div><dt>Excel 資料整理</dt><dd>NT$1,000 起</dd></div>
+            </dl>
+            <p>適合：營收表、庫存表、名單、報價單。</p>
+            <p>交付：整理好的 Excel 檔，含資料清理、公式加總、篩選排序、表格美化與 A4 列印設定。</p>
+          </li>
+          <li class="service-card" id="srv-ppt">
+            <h3>PPT 簡報製作</h3>
+            <dl class="srv-prices">
+              <div><dt>PPT 簡報（10 頁）</dt><dd>NT$2,000 起</dd></div>
+            </dl>
+            <p>適合：提案、新品介紹、活動說明、對內報告。</p>
+            <p>交付：PPT 檔＋PDF 檔，整理重點、統一版型、圖表與配圖。</p>
+          </li>
+          <li class="service-card" id="srv-social">
+            <h3>社群圖文與 AI 文案／繪圖</h3>
+            <dl class="srv-prices">
+              <div><dt>社群貼文文案＋配圖（4 篇）</dt><dd>NT$2,000 起</dd></div>
               <div><dt>AI 文案／AI 繪圖</dt><dd>NT$1,000 起</dd></div>
+            </dl>
+            <p>適合：IG／FB 貼文圖文、宣傳文案、活動主視覺、LINE 圖文選單與推播圖。</p>
+            <p class="srv-note">交付文案稿與圖檔（由店家自行上傳）；AI 繪圖僅供線上／數位用途，不接大圖印刷輸出。</p>
+          </li>
+          <li class="service-card" id="srv-sticker">
+            <h3>LINE 貼圖製作</h3>
+            <dl class="srv-prices">
               <div><dt>LINE 靜態貼圖</dt><dd>NT$80／張</dd></div>
               <div><dt>LINE 動態貼圖</dt><dd>NT$100／張</dd></div>
             </dl>
-            <p class="price-note">AI 文案／AI 繪圖僅供線上／數位用途，不接大圖印刷輸出。</p>
-          </section>
-          <section class="price-card price-card-wide" id="price-script" aria-labelledby="price-script-title">
-            <h4 id="price-script-title">小說改編與影音腳本</h4>
-            <dl class="price-list">
-              <div><dt>短劇劇本、YouTube 說書腳本、分集大綱、對白與分鏡規劃</dt><dd>依專案報價</dd></div>
+            <p>適合：個人、寵物、店家品牌專屬貼圖。</p>
+            <p>交付：以 AI 輔助繪製並依 LINE 規格整理成壓縮檔；上架由您自己操作。</p>
+          </li>
+          <li class="service-card" id="srv-script">
+            <h3>小說改編與影音腳本</h3>
+            <dl class="srv-prices">
+              <div><dt>短劇劇本／YouTube 說書腳本／分集大綱與分鏡規劃</dt><dd>依專案報價</dd></div>
             </dl>
-            <p class="price-note">由客戶提供原著或授權文本，僅供文字腳本。</p>
-          </section>
-        </div>
+            <p>交付：文字腳本。請提供原著或已取得授權的文本；只做文字，不含影片生成、配音與剪輯。</p>
+          </li>
+        </ul>
         <details class="price-poster">
           <summary>完整價目表海報（手機長按可存圖轉傳）</summary>
           <a href="images/price-list.jpg" target="_blank" rel="noopener noreferrer"><img src="images/price-list.jpg" width="1086" height="1448" alt="簡沛賞 AI訓練師 服務價目表海報" loading="lazy"></a>
         </details>
-        </div>
-        <p class="price-line">價目表為起價參考，先確認內容與交期，再報固定價。</p>
-        <p class="center"><a class="btn-line" href="https://line.me/R/ti/p/@670luclt" target="_blank" rel="noopener noreferrer">加 LINE 詢問</a></p>
+        <p class="center" style="margin-top: 20px;"><a class="btn-line" href="https://line.me/R/ti/p/@670luclt" target="_blank" rel="noopener noreferrer">加 LINE 詢問</a></p>
       </div>
     </section>
 

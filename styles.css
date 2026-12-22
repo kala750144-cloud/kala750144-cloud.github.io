@@ -1154,3 +1154,41 @@ a.btn-outline:active {
   color: var(--navy);
   outline: none;
 }
+
+/* ---- v19：服務卡片內嵌價目樣式 ---- */
+.service-card[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
+.srv-prices {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(201, 162, 74, 0.08);
+  border: 1px solid var(--gold-hair);
+}
+.srv-prices > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding: 5px 0;
+  border-bottom: 1px dashed rgba(227, 199, 122, 0.18);
+}
+.srv-prices > div:last-child { border-bottom: 0; }
+.srv-prices dt {
+  color: var(--cream);
+  font-size: 15px;
+  line-height: 1.45;
+  min-width: 0;
+}
+.srv-prices dd {
+  margin: 0;
+  flex: 0 0 auto;
+  color: var(--gold-lt);
+  font-weight: 700;
+  font-size: 15.5px;
+  white-space: nowrap;
+  text-align: right;
+}
+.srv-note {
+  color: var(--muted);
+  font-size: 14.5px;
+}
