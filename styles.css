@@ -1117,3 +1117,40 @@ a.btn-outline:active {
   .site-nav a.nav-more, .site-nav a.nav-cert { padding: 0 12px; }
   .site-nav .nav-line { padding: 0 12px; margin-left: 2px; }
 }
+
+/* ---- v18：右下角浮動「回頂部」按鈕 ---- */
+.back-top {
+  position: fixed;
+  right: 16px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 48;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: rgba(14, 27, 51, 0.94);
+  color: var(--gold-lt);
+  border: 1px solid var(--gold);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+.back-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-top:hover,
+.back-top:focus-visible {
+  background: var(--gold);
+  color: var(--navy);
+  outline: none;
+}

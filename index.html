@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=17">
+  <link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -473,12 +473,22 @@
     </div>
   </footer>
 
+  <a class="back-top" id="back-top" href="#top" aria-label="回到最上面">↑ 回頂部</a>
+
   <script>
     (function () {
       var toggle = document.getElementById('nav-toggle');
       document.querySelectorAll('.site-nav a').forEach(function (link) {
         link.addEventListener('click', function () { toggle.checked = false; });
       });
+      var backTop = document.getElementById('back-top');
+      if (backTop) {
+        var onScroll = function () {
+          backTop.classList.toggle('is-visible', window.scrollY > 320);
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      }
     })();
   </script>
 </body>
