@@ -1118,41 +1118,55 @@ a.btn-outline:active {
   .site-nav .nav-line { padding: 0 12px; margin-left: 2px; }
 }
 
-/* ---- v18：右下角浮動「回頂部」按鈕 ---- */
+/* ---- v20：右下角精簡浮動「回頂部」圓鈕（半透明不遮右側價目與文字） ---- */
 .back-top {
   position: fixed;
-  right: 16px;
-  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  right: 10px;
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
   z-index: 48;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  padding: 0 16px;
-  border-radius: 999px;
-  background: rgba(14, 27, 51, 0.94);
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(14, 27, 51, 0.72);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
   color: var(--gold-lt);
-  border: 1px solid var(--gold);
-  font-size: 14px;
+  border: 1px solid rgba(201, 162, 74, 0.65);
+  font-size: 17px;
+  line-height: 1;
   font-weight: 700;
-  letter-spacing: 0.03em;
   text-decoration: none;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
   opacity: 0;
   visibility: hidden;
   transform: translateY(8px);
-  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease, background 0.2s ease;
 }
 .back-top.is-visible {
-  opacity: 1;
+  opacity: 0.82;
   visibility: visible;
   transform: translateY(0);
 }
 .back-top:hover,
 .back-top:focus-visible {
+  opacity: 1;
   background: var(--gold);
   color: var(--navy);
+  border-color: var(--gold);
   outline: none;
+}
+@media (min-width: 1120px) {
+  .back-top {
+    right: 20px;
+    bottom: 24px;
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
 }
 
 /* ---- v19：服務卡片內嵌價目樣式 ---- */
