@@ -928,3 +928,192 @@ a.btn-outline:active {
 }
 .footer-links { margin-top: 8px; text-align: center; }
 .footer-links a { color: var(--gold-lt); text-underline-offset: 3px; }
+
+
+/* ---- v16：首頁服務標籤與快速導覽、文字版價目表、真實客戶評價 ---- */
+.hero-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 14px;
+}
+.hero-services li { margin: 0; }
+.hero-services a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: rgba(201, 162, 74, 0.10);
+  color: var(--gold-lt);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.hero-services a:hover,
+.hero-services a:focus-visible { background: rgba(201, 162, 74, 0.22); color: var(--cream); }
+.hero-services a:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 2px; }
+.hero .hero-note { margin: 0 0 18px; color: var(--muted); }
+.hero-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.hero-quick .btn-line,
+.hero-quick .btn-outline { min-width: 0; padding: 0 20px; }
+
+#pricing { scroll-margin-top: calc(var(--header-h) + 14px); }
+.pricing { margin-top: 40px; }
+.price-title { margin-top: 0; }
+.price-intro {
+  max-width: 40em;
+  margin: 0 auto 22px;
+  text-align: center;
+}
+.price-grid {
+  display: grid;
+  gap: 14px;
+}
+.price-card {
+  background: linear-gradient(180deg, var(--navy-3), var(--navy));
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius);
+  padding: 18px 18px 16px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.price-card h4 {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--gold-hair);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gold-lt);
+  letter-spacing: 0.02em;
+}
+.price-list { margin: 0; }
+.price-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px dashed rgba(227, 199, 122, 0.18);
+}
+.price-list > div:last-child { border-bottom: 0; }
+.price-list dt {
+  color: var(--cream);
+  font-size: 16px;
+  line-height: 1.5;
+  min-width: 0;
+}
+.price-list dd {
+  margin: 0;
+  flex: 0 0 auto;
+  color: var(--gold-lt);
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+  text-align: right;
+}
+.price-sub {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+.price-note {
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.price-note a { text-underline-offset: 3px; }
+
+.price-poster {
+  margin: 22px auto 0;
+  max-width: 720px;
+  border: 1px solid var(--gold-line);
+  border-radius: 12px;
+  background: rgba(201, 162, 74, 0.05);
+}
+.price-poster summary {
+  cursor: pointer;
+  padding: 12px 16px;
+  color: var(--gold-lt);
+  font-weight: 700;
+  font-size: 15.5px;
+  text-align: center;
+  list-style-position: inside;
+}
+.price-poster summary:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 2px; }
+.price-poster a { display: block; padding: 0 12px 14px; }
+.price-poster img {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.review-card {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 22px 20px 18px;
+  background: linear-gradient(180deg, var(--navy-3), var(--navy));
+  border: 1px solid var(--gold-line);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.review-quote { margin: 0 0 16px; }
+.review-quote p {
+  margin: 0;
+  color: var(--cream);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.8;
+}
+.review-shot {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--gold-hair);
+  background: #fff;
+}
+.review-shot img { width: 100%; height: auto; display: block; }
+.review-shot:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 3px; }
+.review-source {
+  margin-top: 12px;
+  font-size: 14.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 719px) {
+  .hero { padding-bottom: 36px; }
+  .hero-services { gap: 6px; margin: 12px 0; }
+  .hero-services a { font-size: 14px; padding: 4px 10px; min-height: 32px; }
+  .hero-quick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hero-quick .btn-line { grid-column: 1 / -1; width: 100%; max-width: none; }
+  .hero-quick .btn-outline { width: 100%; min-width: 0; padding: 0 10px; }
+  .price-list dt, .price-list dd { font-size: 15.5px; }
+  .review-card { padding: 18px 14px 16px; }
+  .review-quote p { font-size: 17px; }
+}
+
+@media (min-width: 720px) {
+  .price-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .price-card-wide { grid-column: 1 / -1; }
+}
+
+/* 桌機選單新增「價目表」「真實評價」後，平板寬度避免擠在一起 */
+@media (min-width: 720px) and (max-width: 1099px) {
+  .site-nav { gap: 10px; }
+  .site-nav a { font-size: 13px; }
+  .site-nav a.nav-more, .site-nav a.nav-cert { padding: 0 12px; }
+  .site-nav .nav-line { padding: 0 12px; margin-left: 2px; }
+}
