@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=15">
+  <link rel="stylesheet" href="styles.css?v=20">
   <style>
     /* 證照頁：卡片沿用網站的海軍藍與金色框線，之後新增證照只要再加一張 .cert-card */
     .cert-grid {
@@ -45,6 +45,7 @@
       text-align: center;
     }
     .cert-meta li { color: var(--muted); font-size: 16px; line-height: 1.8; }
+    .cert-meta li.cert-note { color: var(--gold-lt); font-size: 15px; margin-top: 4px; }
     @media (min-width: 720px) {
       .cert-card { padding: 24px; }
       .cert-card figcaption { font-size: 24px; }
@@ -70,7 +71,7 @@
       </label>
       <nav class="site-nav" aria-label="主要">
         <a href="index.html#about">關於我</a>
-        <a href="index.html#services">服務項目</a>
+        <a href="index.html#services">服務與價目</a>
         <a href="index.html#works">作品集</a>
         <a class="nav-more nav-cert" href="certificates.html" aria-current="page">證照</a>
         <a class="nav-more" href="works.html">更多作品</a>
@@ -104,6 +105,7 @@
             <ul class="cert-meta">
               <li>勞動部 發</li>
               <li>生效日期：民國103年06月29日</li>
+              <li class="cert-note">註：證照上所載姓名為本人改名前之舊名（現名：簡沛賞）。</li>
             </ul>
           </figure>
         </div>
